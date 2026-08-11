@@ -1,2 +1,4 @@
-# .github
-OnTheCast _ Devs Configs
+## OnTheCast Config Repo For Github
+
+> [!NOTE]
+> Nothing To See here.
