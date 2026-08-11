@@ -1,9 +1,9 @@
 # OnTheCast_Devs
 
 > [!NOTE]
-> OnTheCast Team Is Made & Managed By [@treeentertainment](/treeentertainment)
+> OnTheCast Team Is Made & Managed By [@treeentertainment](https://github.com/treeentertainment)
 > 
-> If you have any questions, Please Contact [@treeentertainment](/treeentertainment) with subject "OnTheCast"
+> If you have any questions, Please Contact [@treeentertainment](https://github.com/treeentertainment) with subject "OnTheCast"
 
 ## Project Summary
 - If you know what a DJ does, you'll easily get the idea behind this project.
