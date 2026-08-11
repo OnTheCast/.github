@@ -1,4 +1,4 @@
-## OnTheCast Config Repo For Github
+# OnTheCast Configs 
 
 > [!NOTE]
-> Nothing To See here.
+> Nothing To See Here.
